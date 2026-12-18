@@ -23,11 +23,11 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
-      - name: Build debug APK
-        run: gradle assembleDebug
-      - name: Upload APK
+      - name: Build release APK
+        run: gradle assembleRelease
+      - name: Upload release APK
         uses: actions/upload-artifact@v4
         with:
-          name: ASTRA-AI-debug-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: ASTRA-AI-Release-Candidate
+          path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
