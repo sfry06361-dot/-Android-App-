@@ -157,7 +157,7 @@ class MainActivity : Activity() {
 
     private fun field(hintText: String, secret: Boolean = false) = EditText(this).apply {
         hint = hintText; setTextColor(Color.WHITE); setHintTextColor(muted)
-        textSize = 13f; singleLine = true
+        textSize = 13f; setSingleLine(true)
         background = null
         inputType = if (secret) InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD else InputType.TYPE_CLASS_TEXT
         setPadding(dp(8), 0, dp(8), 0)
